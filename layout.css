@@ -99,3 +99,6 @@ a.more:hover {color:var(--accent);text-shadow:none}
 @media(max-width:620px){ .track > a { --frame-height:210px; } }
 #slidder-wrapper { min-width:0; } @media(max-width:960px){ #slidder-wrapper { float:none; } }
 .track > a[data-backdrop="#000000"] img { clip-path:inset(2px 1px); }
+
+/* Link annotations inserted by browser extensions are not slides. */
+.track > :not(a:has(> img)) { display: none !important; }

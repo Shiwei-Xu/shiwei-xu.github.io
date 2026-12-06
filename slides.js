@@ -1,7 +1,7 @@
 const track = document.querySelector(".track");
 if (track) {
   const dots = document.querySelector(".dots");
-  const slides = Array.from(track.children);
+  const slides = Array.from(track.querySelectorAll(":scope > a > img"), photo => photo.parentElement);
   let active = 0;
   let timer;
   function show(index) {
